@@ -1,0 +1,7 @@
+.git/
+legacy/
+models/python/
+**/bin/
+**/obj/
+**/.vs/
+**/.venv/

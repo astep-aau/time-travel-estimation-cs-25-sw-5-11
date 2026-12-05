@@ -1,0 +1,33 @@
+# .NET
+bin/
+obj/
+.vs/
+*.user
+TestResults/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+.pytest_cache/
+
+# Editors / OS
+.idea/
+.DS_Store
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# Local overrides for docker-compose (ports)
+.env
+
+# TSMini datasets (large; regenerate with models/TSMini/prepare_data.py)
+models/TSMini/data/*.h5
+models/TSMini/data/*.pkl
+
+# Database dumps made by database/scripts/database_dump.py (shared via Google Drive, not git)
+database/shared/
+
+# models/scripts/compare_models.py: exact Frechet cache (large, recomputed when missing)
+models/results/*/exact_cache.npz
